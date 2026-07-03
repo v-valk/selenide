@@ -84,10 +84,10 @@ public class AppiumSwipeTo extends FluentCommand {
     return new Sequence(finger, 1)
       .addAction(finger.createPointerMove(ofMillis(0),
         PointerInput.Origin.viewport(), scrollCoordinates.getStartX(), scrollCoordinates.getStartY()))
-      .addAction(finger.createPointerDown(PointerInput.MouseButton.MIDDLE.asArg()))
+      .addAction(finger.createPointerDown(PointerInput.MouseButton.LEFT.asArg()))
       .addAction(finger.createPointerMove(ofMillis(200),
         PointerInput.Origin.viewport(), scrollCoordinates.getEndX(), scrollCoordinates.getEndY()))
-      .addAction(finger.createPointerUp(PointerInput.MouseButton.MIDDLE.asArg()));
+      .addAction(finger.createPointerUp(PointerInput.MouseButton.LEFT.asArg()));
   }
 
   private AppiumSwipeOptions extractOptions(Object @Nullable [] args) {
